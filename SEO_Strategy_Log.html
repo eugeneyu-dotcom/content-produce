@@ -391,7 +391,7 @@
       <div class="pending-item-body">
         <p class="pending-item-title">Legend 近期新文章全部「URL is unknown to Google」 <span class="tag legend">Legend</span></p>
         <p class="pending-item-desc">bigfoot（09-11）、loch-ness（09-14）、yeti（09-25）加上這週萬聖節 4 篇（kuchisake、midnight game、wendigo、jersey devil）共 7 篇，Google 連網址都還沒登記。其中 bigfoot、yeti 已經送過 Indexing API 仍然沒動；loch-ness 與 chupacabra 則是之前漏送，這次補送了。Legend 是四站裡最新、權威最低的站，新文章被爬取的優先度本來就低，加上首頁/分類頁是否有足夠的內部連結指向新文章也值得檢查。</p>
-        <p class="pending-item-next">下一步：<strong>10-20 前後重查這 7 個網址</strong>；仍未登記就加強首頁與分類頁的內部連結曝光，而不是繼續重送通知</p>
+        <p class="pending-item-next">下一步：<strong>10-20 前後重查這 7 個網址</strong>；仍未登記就加強首頁與分類頁的內部連結曝光，而不是繼續重送通知。11-27 更新：第 29 階段的分析顯示 Legend 09 到 10 月發佈的 8 篇在 10-30 全部沒收錄，Legend 這週主推用 URL Inspection 重查這 8 篇，並從 daruma-san、kokkuri-san 加內鏈過去，先不加新文章</p>
       </div>
     </div>
 
@@ -426,7 +426,7 @@
       <span class="pending-dot"></span>
       <div class="pending-item-body">
         <p class="pending-item-title">Sheet 沒有待 HC 的新字了，既有文章等 HC 改寫約 15 篇 <span class="tag all">全站</span></p>
-        <p class="pending-item-desc">11-17 起 Sheet 上沒有 Pending、Modify Pending 或 Active 的列，只剩兩個空白候選：Desk「デスクツアー おすすめ」、joaillerie「améthyste signification vertus」。既有文章等 HC 改寫：見第 21 階段盤點，例如 joaillerie 的 saphir-bleu、bijoux-serpent、plume、papillon，Dream 的 chased-dreams、collective-unconscious（same-house 在觀察期），Legend 的 mothman。補 HC 的速度仍是瓶頸。</p>
+        <p class="pending-item-desc">11-17 起 Sheet 上沒有 Pending、Modify Pending 或 Active 的列，只剩兩個空白候選：Desk「デスクツアー おすすめ」、joaillerie「améthyste signification vertus」（寶石類，依第 29 階段的分析不建議寫）。第 29 階段重新推薦的 active imagination jung、médaille miraculeuse signification、モニター 高さ 目線（Legend 備選 is the momo challenge real）還沒加進 Sheet。既有文章等 HC 改寫：見第 21 階段盤點，例如 joaillerie 的 saphir-bleu、bijoux-serpent、plume、papillon，Dream 的 chased-dreams、collective-unconscious（same-house 在觀察期），Legend 的 mothman。補 HC 的速度仍是瓶頸。</p>
         <p class="pending-item-next">下一步：<strong>每週挑每站一個</strong>；補好 HC 後 Status 我會一併改 Active（agent 只認精確的 Active）</p>
       </div>
     </div>
@@ -1798,8 +1798,91 @@
     <p class="entry-desc" style="margin-top:0.6rem; font-size: 0.85rem;">待觀察：約 11-25 做 manifest／latent 的 CTR 檢查、這週 4 個網址加 11-11 的 5 個網址的 URL Inspection、掉牙排名第 1 週；約 12-01 做 11-10 核心更新前後比較、掉牙第 3 週、月光石收錄；jungian-shadow-dreams 與 same-house 維持觀察期，不改標題、不重送 Indexing API。Desk「デスク 人間工学」目前是分類頁 functional-ergonomics 排第 28.7 名、拿到 4 點擊，專門寫這個詞的 desk-ergonomics-basics-pain-guide 是 11-10 才發佈、還沒有曝光，先等收錄，不動分類頁。</p>
   </section>
 
+  <section class="phase">
+    <div class="phase-head">
+      <span class="phase-index">29</span>
+      <h2 class="phase-title">文章分類標籤分析：收錄是最大的差別，KD 預測不了成效</h2>
+      <span class="phase-when">11-27</span>
+    </div>
+    <p class="phase-summary">把四站文章依來源、發佈時期、搜尋意圖、結構（快答、表格、篇幅）、標題策略、KD、內鏈、分類與收錄狀態打上標籤，對照 GSC 逐日曝光，看哪些標籤或組合的文章表現較好。結論是收錄壓過一切，其他標籤多半看不出作用；選題原則依此改寫，並更正了上一輪選字時的兩個錯誤判斷。完整報告與每篇標籤存在 Search_Console_Check/article_tags/（report_20261127.md、articles_tagged.csv）。</p>
+
+    <div class="entry">
+      <span class="tag all">全站</span>
+      <div class="entry-body">
+        <p class="entry-title">方法：同站內排位，打亂標籤做檢定，再做多重比較校正</p>
+        <p class="entry-desc">164 篇扣掉 noindex 7 篇與發佈未滿 21 天的 10 篇，分析 147 篇，GSC 資料到 11-24。指標是每日曝光換成站內百分位（0 最差、1 最好），消掉四站流量規模的差異；點擊全部只有約 120 次，不拿來當主要指標。顯著性用同站內打亂標籤的置換檢定，再做 Benjamini–Hochberg 校正（q &lt; 0.05 才算可信），另外做一個同時放入所有標籤、KD、發佈天數、站別的迴歸。搜尋量沒有放進來：現有 GKP 檔只對上 12 篇的關鍵字。KD 是 11-19 用現在的 SERP 算的，不是發佈當時的。這是探索性分析，不是實驗。</p>
+      </div>
+    </div>
+    <div class="entry">
+      <span class="tag all">全站</span>
+      <div class="entry-body">
+        <p class="entry-title">收錄是唯一強而穩的訊號，而收錄率主要跟發佈時期有關</p>
+        <p class="entry-desc">10-30 已收錄的 72 篇站內百分位 0.67，其餘 75 篇 0.34（q = 0.004）。收錄率：06-11 到 08-31 發佈的 81%（q = 0.013），遷移老文章 30%（q = 0.026），09 到 10 月發佈的只有 54%，Legend 這段時間的 8 篇全部沒收錄。「有表格」收錄率 61%，但跟發佈時期高度重疊，分不開。掛在分類頁或被 3 篇以上文章連到的文章收錄率反而較低，原因是遷移老文章被連得最多、收錄率也最低，能說的只有「內鏈數量看不出幫助收錄」。</p>
+        <p class="entry-desc">只看已收錄的 72 篇，沒有任何標籤通過校正。最接近的是標題策略：question（10 篇）與 number（12 篇）百分位 0.80，contrast 0.60，但 q = 0.53，只能當線索，輪替順序不改。</p>
+      </div>
+    </div>
+    <div class="entry">
+      <span class="tag all">全站</span>
+      <div class="entry-body">
+        <p class="entry-title">看不出作用的：KD、HC 與否、篇幅、內鏈數；快答的係數不能採信</p>
+        <p class="entry-desc">KD ≥ 55 的百分位 0.50、35 到 54 是 0.53、&lt; 35 反而 0.44，迴歸係數 +0.02、區間跨 0，表現最好的幾篇 KD 都在 60 到 70，所以 kd_score.js 目前預測不了成效，選題不再以 KD 為主要依據。另外 joaillerie 的寶石字 KD 偏低，是因為腳本把 lithothérapie 商店（perlesandco、123ambre 等）列為小站，而這些商店正是佔滿第 1 頁的對手。HC 與否收錄率略高（+15 個百分點，q = 0.23），收錄後的表現沒差。篇幅、關鍵字長短、被連篇數、出站連結數也都看不出作用。</p>
+        <p class="entry-desc">迴歸裡扣掉其他因素後還是正的：起源／為什麼／真假意圖 +0.17（區間 +0.03 到 +0.29），比較意圖 +0.19（+0.01 到 +0.38），但單一標籤檢定的 q 只有 0.23 與 0.36，算弱訊號。「有快答」係數 +0.48 最大，但 7 篇裡有 3 篇是 11-19 因為表現已經最好才被挑去加的，另外 4 篇也有類似問題，因果倒過來，不能採信。</p>
+      </div>
+    </div>
+    <div class="entry">
+      <span class="tag all">全站</span>
+      <div class="entry-body">
+        <p class="entry-title">站內分類有明顯好壞，方向跟人工判讀一致</p>
+        <p class="entry-desc">篇數少，q 都沒過 0.05，但方向一致。joaillerie：Rites de Passage 較好（百分位 0.67、排名中位數 10.6），Énergie des Pierres 寶石類較差（12 篇，0.40、排名中位數 57、0 點擊）。Dream：Jungian Archetypes 較好（0.72、排名中位數 12），Universal Symbolic Themes 單一夢境意義較差（12 篇，排名中位數 46、0 點擊）。Legend：Rituals &amp; Forbidden Games（0.60、20 點擊）與 Moral Panics（0.71）較好，Cryptids 較差（9 篇，0.30，p = 0.015）。Desk 各分類篇數太少，看不出差別。另外 oeil-bleu-grec 在 11-19 補快答之前就在下滑：月曝光從 7 到 8 月約 850 降到 11-01 到 11-24 的 273，排名 14 到 25，時間跟 11-10 核心更新重疊，之後判讀補快答成效時要扣掉這段趨勢。</p>
+      </div>
+    </div>
+    <div class="entry">
+      <span class="tag all">全站</span>
+      <div class="entry-body">
+        <p class="entry-title">更正上一輪選字的兩個判斷</p>
+        <p class="entry-desc">一、我說「只有日本傳說叢集在成長」，但這段時間 Legend 新增的日本傳說只有 2 篇，成長主要來自 daruma-san 與 kokkuri-san 補快答，不能說成叢集效果；Legend 真正的瓶頸是新文章沒收錄。二、我推薦再寫寶石，但 joaillerie 13 篇寶石文章沒有一篇排起來，推薦依據是偏低的 KD，而 KD 對寶石字正好失準。兩點都是 Eugene 指出的，已改正，寶石類這輪全部拿掉。</p>
+      </div>
+    </div>
+    <div class="entry">
+      <span class="tag all">全站</span>
+      <div class="entry-body">
+        <p class="entry-title">依分析結果重新推薦本週關鍵字</p>
+        <p class="entry-desc">原則：先處理收錄；只從站內排得起來的分類挑；角度偏向起源、為什麼、真假或比較；KD 只當參考。Legend 主推不加新文章，先用 URL Inspection 查 09 到 10 月沒收錄的 8 篇，並從 daruma-san、kokkuri-san 加內鏈過去；若要新文章，備選「is the momo challenge real」（KD 35，道德恐慌類、真假意圖，站內沒寫過）。Dream 主推「compensatory function of dreams jung」（KD 35，Jungian 類，站內只有幾篇順帶提到），備選「continuity hypothesis dreams」（KD 35）。joaillerie 主推「médaille miraculeuse signification」（KD 35，Rites 類，有 1830 年的起源故事，第 1 頁是宗教網站，不是飾品店），備選「croix huguenote signification」（KD 35）。Desk 維持「モニター 高さ 目線」（KD 35），要跟筆電架、視訊鏡頭兩篇區隔。</p>
+        <p class="entry-desc">拿掉的：améthyste 與 quartz rose（寶石類）；hasshaku sama 與 kisaragi station（KD 80，而且推薦理由是上面更正過的叢集說法）；bracelet fil rouge（所在的 Totems 類 4 篇只有 oeil-bleu-grec 排得起來，SERP 是 Pinterest 與 Facebook）；dream about cheating 這類單一夢境意義。另外，ケーブル ボックス 100均 那列已改回 USED。</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <span class="tag all">全站</span>
+      <div class="entry-body">
+        <p class="entry-title">補上搜尋量：Dream 主推改成 active imagination jung</p>
+        <p class="entry-desc">Keyword Planner，所有位置、所有語言，2025-11 到 2026-10，帳戶沒有投放，只給區間。médaille miraculeuse signification 100 到 1000（英文 miraculous medal meaning 1000 到 1 萬，不同語言市場，只當需求參考）；croix huguenote signification 100 到 1000；モニター 高さ 目線 100 到 1000；is the momo challenge real 100 到 1000，但三個月與一年的變化都是 −90%，是在退燒的話題（momo challenge 本身查不到數字，可能是敏感字被隱藏）。</p>
+        <p class="entry-desc">compensatory function of dreams jung 與 continuity hypothesis dreams 都沒有數字，量太小。補查的變體：active imagination jung 100 到 1000（三個月 +900%），active imagination 1000 到 1 萬，continuity hypothesis 100 到 1000，dream work freud 100 到 1000，jung dream theory 1000 到 1 萬，compensatory dreams 10 到 100。Dream 主推改成「active imagination jung」：同樣在 Jungian 類，KD 35，站內只有 anima-and-animus 與 secular-spirituality 兩篇順帶提到，沒有專篇；備選改成「continuity hypothesis」（去掉 dreams）。jung dream theory 量最大，但可能跟 jungian-dream-symbols-guide 搶同一批查詢，先不排。</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <span class="tag legend">Legend</span>
+      <div class="entry-body">
+        <p class="entry-title">收錄處理：11 月新文章都收錄了，Legend 9～10 月還有 7 篇卡住</p>
+        <p class="entry-desc">11-27 用 URL Inspection 查了 28 個網址（結果存成 article_tags/inspect_20261127.json）。11-11 與 11-17 的新文章全部已收錄（hanako-san、japanese-urban-legends、mandela-effect、desk-ergonomics、cable-box、dream-about-being-late、fleur-de-lys），wendigo 也在 11-15 收錄了。還卡住的：bigfoot、kuchisake-onna、jersey-devil、light-as-a-feather 是 Discovered，loch-ness、yeti、midnight-game 仍是 URL unknown；七篇都在 sitemap 裡，但幾乎沒有已收錄的文章連過去。Legend 的 9 篇遷移老文章與早期 HC 文章（satanic-panic、backrooms、mothman 等）是 Crawled - currently not indexed，爬過但不收，屬於品質問題，這輪不處理。</p>
+        <p class="entry-desc">兩篇改寫還沒被重爬：teeth-falling 最後爬取 11-11（11-17 改寫），perle 最後爬取 09-20（11-11 改寫）。月光石從 Discovered 退回 URL unknown。</p>
+        <p class="entry-desc">做法：從已收錄、曝光最大的三篇加內鏈過去，只加一段說明關聯的文字，內容都對照過目標文章：daruma-san 連到 midnight-game 與 kuchisake-onna，kokkuri-san 連到 light-as-a-feather 與 midnight-game，chupacabra 連到 loch-ness、jersey-devil、bigfoot、yeti。分析顯示內鏈數量看不出幫助收錄，所以這是低成本的嘗試，不是有把握的修法；推送後對 7 篇、月光石與掉牙重送 Indexing API。約 12-11 重查。</p>
+      </div>
+    </div>
+    <div class="entry">
+      <span class="tag all">全站</span>
+      <div class="entry-body">
+        <p class="entry-title">三個新字加進 Sheet，HC 骨架已備妥</p>
+        <p class="entry-desc">active imagination jung、médaille miraculeuse signification、モニター 高さ 目線 用 append 加進 Sheet，Status 設成 Pending。Pillar Post Dimesion 沿用各分類驗證過的值；Desk 原本用的「1. 機能的人間工学 (Functional Ergonomics)」在分類頁找不到這段文字（resolvePillarSlug 會回空字串），這列改用頁面上實際有的「デスクの人間工学」。HC 骨架存成 HC_skeletons_20261127.txt，每篇都寫了跟既有文章的區隔：médaille miraculeuse 對 medaille-bapteme，モニター 高さ 對筆電架、視訊鏡頭、螢幕支架、人間工學入門四篇。</p>
+      </div>
+    </div>
+
+    <p class="entry-desc" style="margin-top:0.6rem; font-size: 0.85rem;">分析可以重跑：先用 pull_daily.py 拉新的 GSC 檔，再跑 tag_analysis.py；收錄狀態是 10-30 的快照，下次 URL Inspection 全面重查後，收錄相關的結論要跟著更新。</p>
+  </section>
+
   <footer>
-    資料來源：<code style="font-family:'IBM Plex Mono',monospace">git log</code> 與 Search_Console_Check 的 GSC 報告，commit 連結指向 GitHub 上的 content-produce repo。這份文件持續更新，最後一次補充：2026-11-18。
+    資料來源：<code style="font-family:'IBM Plex Mono',monospace">git log</code> 與 Search_Console_Check 的 GSC 報告，commit 連結指向 GitHub 上的 content-produce repo。這份文件持續更新，最後一次補充：2026-11-27。
   </footer>
 </div>
 
