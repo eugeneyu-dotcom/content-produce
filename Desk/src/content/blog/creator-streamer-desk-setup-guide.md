@@ -32,7 +32,7 @@ heroImage: "/media-images/posts/creator-streamer-desk-setup-guide.webp"
 
 ## 最後に、見た目の統一感
 
-<p>配線・照明・モニターを整えたうえで、最後に効いてくるのがデスク全体の色味の統一感です。<a href="/category/color-theory-and-materiality/">マットブラックのガジェット</a>で揃えると、画面越しでも雑多な印象になりにくく、機材が増えても画面がまとまって見えます。カメラの買い替えは、この3つを整えたあとで十分間に合います。</p>
+<p>配線・照明・モニターを整えたうえで、最後に効いてくるのがデスク全体の色味の統一感です。<a href="/category/color-theory-and-materiality/">マットブラックのガジェット</a>で揃えると、画面越しでも雑多な印象になりにくく、機材が増えても画面がまとまって見えます。カメラの買い替えは、この3つを整えたあとで十分間に合います。</p><p>カメラをどの高さに置くかで迷ったら<a href="/blog/webcam-position-desk-mesen/">ウェブカメラの位置</a>を、配信よりもオンライン会議が中心なら<a href="/blog/setup-web-kaigi-multi-worker/">会議向けのデスク環境</a>も参考になります。</p>
 
 <figure class="aligncenter size-large" style="margin-top: 60px;">
     <img src="/media-images/posts/creator-streamer-desk-setup-guide-footer.webp" alt="配信映えするデスクに必要なのは、良いカメラではない" style="border-radius: 8px; width: 100%; height: auto;" />

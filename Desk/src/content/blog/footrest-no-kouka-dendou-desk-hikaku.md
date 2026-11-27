@@ -29,7 +29,7 @@ heroImage: "/media-images/posts/footrest-no-kouka-dendou-desk-hikaku.webp"
 
 ## デスクの高さ計算より先に、足元から見直してもよかった
 
-<p>振り返ると、椅子とデスクの高さを完璧に合わせようとする前に、まず足元だけ調整するという選択肢を先に試すべきだった。<a href="/blog/zaikin-desk-takasa-keisan/">デスク高さの計算方法</a>を突き詰めるのも一つの解決策ではあるが、そこまで精密な調整をしなくても、フットレストひとつで解決する不快感は案外多い。</p><p>大掛かりな設備投資をする前に、足元という一番手を出しやすい変数から試してみる。私にとっては、それが結果的に一番コストの低い改善だった。</p>
+<p>振り返ると、椅子とデスクの高さを完璧に合わせようとする前に、まず足元だけ調整するという選択肢を先に試すべきだった。<a href="/blog/zaikin-desk-takasa-keisan/">デスク高さの計算方法</a>を突き詰めるのも一つの解決策ではあるが、そこまで精密な調整をしなくても、フットレストひとつで解決する不快感は案外多い。</p><p>大掛かりな設備投資をする前に、足元という一番手を出しやすい変数から試してみる。私にとっては、それが結果的に一番コストの低い改善だった。</p><p>なお、昇降デスクを導入して立ち作業に切り替えた人が、今度は「立っていると疲れる」で悩むことも多い。そちらの原因と対策は<a href="/blog/standing-desk-fatigue-solutions-japan/">スタンディングデスクの記事</a>にまとめてある。</p>
 
 <figure class="aligncenter size-large" style="margin-top: 60px;">
     <img src="/media-images/posts/footrest-no-kouka-dendou-desk-hikaku-footer.webp" alt="フットレストの効果は、電動昇降デスクより劣るのか？3つの視点で検証" style="border-radius: 8px; width: 100%; height: auto;" />

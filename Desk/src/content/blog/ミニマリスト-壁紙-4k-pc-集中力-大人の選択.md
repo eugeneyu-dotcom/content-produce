@@ -35,6 +35,8 @@ PCの壁紙、特にミニマリストデザインの進化は、これからも
 
 最後に、私が今回お話ししたことは、あくまで私自身の経験と感覚に基づいています。壁紙の好みは本当に十人十色で、何が正解ということはありません。重要なのは、あなたがPCを開いたときに、心地よく、そしてポジティブな気持ちになれるかどうかです。もし、今の壁紙に何か違和感を感じているなら、少しの変更が大きな良い変化をもたらすかもしれません。ぜひ、あなたにとって最高のミニマリスト4K PC壁紙を見つけて、毎日のPCライフをより快適なものにしてください。
 
+<p>ただ、壁紙や照明のような環境づくりは集中の入口にすぎません。環境を整えても集中できない日はある、という逆の立場からの話は<a href="/blog/zone-hairu-houhou-shigoto-shuuchuu/">ゾーンに入る方法</a>で、タイマーで作業を区切るやり方が合わなかった体験は<a href="/blog/pomodoro-desktop-apps-guide/">ポモドーロの記事</a>で書いています。</p>
+
 <figure class="aligncenter size-large" style="margin-top: 60px;">
     <img src="/media-images/posts/ミニマリスト-壁紙-4k-pc-集中力-大人の選択-footer.png" alt="ミニマリスト 壁紙 4K PC: 集中力を高める大人の選択" style="border-radius: 8px; width: 100%; height: auto;" />
 </figure>
