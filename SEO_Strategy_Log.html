@@ -1889,11 +1889,23 @@
       </div>
     </div>
 
+    <div class="entry">
+      <span class="tag all">全站</span>
+      <div class="entry-body">
+        <p class="entry-title">12-03 用到 12-01 的資料重跑：結論沒變；11 月中的大跌是另一回事</p>
+        <p class="entry-desc">重跑 tag_analysis.py（GSC 到 12-01，分析 155 篇，多的 8 篇是 11 月初發佈、滿 21 天的）。舊版結果另存為 result_20261127.json、articles_tagged_20261127.csv。收錄仍是最強訊號（0.67 對 0.34）；迴歸裡「起源／為什麼／真假」+0.16（+0.03～+0.29）、「比較」+0.19（+0.01～+0.35）幾乎不變；「有表格」變成剛好過門檻（+0.10，+0.005～+0.20）；KD 仍預測不了成效；分類方向與 11-27 相同、q 都沒過 0.05。成效指標是從發佈日（或 7-01）平均到 12-01 的每日曝光，多一週會被攤平，所以看不出 11 月中的變化。</p>
+        <p class="entry-desc">11 月中的大跌另外比較 10-16～11-12 與 11-16～12-01 的每日曝光：Dream 週曝光從 11-02 那週 1,270 掉到 11-23 那週 256，joaillerie 從 202 掉到 69，Legend 與 Desk 沒有明顯影響（daruma-san 排名維持約 8，曝光少是需求變少）。下跌從 11-13～11-15 開始，比 11-17、11-19 的改寫早，沒動過的 jungian-dream-symbols-guide 也從第 5～6 名掉到 50 名上下，判斷是 11-10 核心更新的後段，不是改寫造成。按分類或意圖拆，變化都只來自 1～3 篇（例如單一夢境意義的 −95% 幾乎全是 pregnant 從第 67 名消失），不能當訊號；看得出的模式是原本第 8～20 名的文章多滑到 20～55 名、60 名以外的直接消失，像整站信任度下調。manifest/latent：舊網址 10-15 就 301，Google 到 11-09 才把曝光轉到新網址，新網址撐了 5 天（每天 85～100 次、第 7～10 名）後掉到每天約 10 次、最近第 40 名上下。11-19 補快答的前後比較（oeil-bleu-grec 191 次、第 24.8 名 → 71 次、第 40.5 名；manifest-vs-latent 446 次、第 10.1 名 → 175 次、第 28.8 名）因為下跌早於改動且整站都在掉，無法歸因，快答不拿掉。</p>
+        <p class="entry-desc">「內鏈越少越容易被收錄」只看新文章就不成立。重跑時「被連 0 篇」收錄率 78%、「被連 3 篇以上」28%，q 從不顯著變成 0.007，但這個變化是我自己造成的：tag_analysis.py 用的是現在的內鏈數，而 11-27／28 我刻意替未收錄文章補了內鏈，未收錄文章的內鏈數因此變多，因果倒過來。改用 10-29 的 repo（commit 413a6c8）重算當時的內鏈數，對上 10-30 的收錄快照：遷移老文章（86 篇）0 篇 38%、1～2 篇 18%、3 篇以上 14%，負相關仍在；排除遷移老文章、發佈滿 21 天的新文章（78 篇）是 0 篇 74%、1～2 篇 81%、3 篇以上 55%，不是單調下降，同站同發佈期內打亂檢定 p = 0.38，看不出關係。新文章裡 3 篇以上未收錄的 5 篇（maintain-focus、common-dream-symbols、evolutionary-reason、manifest-vs-latent、satanic-panic）都是「爬過不收」，其中四篇是主題跟站內其他文章重疊的那種（後來有三篇被合併），所以被連多與不收錄的共同原因比較可能是「主題重複」，不是內鏈本身。結論維持：內鏈數量看不出幫助收錄，也看不出有害。之後 tag_analysis.py 若要再看內鏈，要改成用收錄快照當天的內鏈數。</p>
+        <p class="entry-desc">Desk 有 4 篇的分類名稱打錯字，會顯示在文章頁的「カテゴリー」欄與 blog 列表：magnetic-cable-holder 寫成「配線管理の美學」、wireless-charging 寫成「配線管理의 美學」（混了韓文），pomodoro-desktop-apps 與 sagyo-koritsu 寫成「集中とフローの心理學」，全部改成跟其他文章一致的寫法（commit 01e435a）。純顯示修正，不送 Indexing API。另外 joaillerie（「Énergie des Pierres」對「L'Énergie des Pierres et la Guérison」）、Dream、Legend 也有同一分類用兩種名稱的情況，不是錯字，這次沒動。</p>
+        <p class="entry-desc">本週建議（待 Eugene 決定）：新增 Dream「dream work freud」（每月 100～1,000，manifest/latent 那組查詢證明站內佛洛伊德主題排得起來，站內只有兩篇各一句帶到 condensation／displacement，標題輪到 question）與 joaillerie「croix huguenote signification」（跟 médaille miraculeuse 同題型，風險是 médaille 還沒驗證）。Dream 與 joaillerie 的既有文章在核心更新穩定前不動；Legend、Desk 不加新文章，等約 12-11 的收錄重查。</p>
+      </div>
+    </div>
+
     <p class="entry-desc" style="margin-top:0.6rem; font-size: 0.85rem;">分析可以重跑：先用 pull_daily.py 拉新的 GSC 檔，再跑 tag_analysis.py；收錄狀態是 10-30 的快照，下次 URL Inspection 全面重查後，收錄相關的結論要跟著更新。</p>
   </section>
 
   <footer>
-    資料來源：<code style="font-family:'IBM Plex Mono',monospace">git log</code> 與 Search_Console_Check 的 GSC 報告，commit 連結指向 GitHub 上的 content-produce repo。這份文件持續更新，最後一次補充：2026-11-27。
+    資料來源：<code style="font-family:'IBM Plex Mono',monospace">git log</code> 與 Search_Console_Check 的 GSC 報告，commit 連結指向 GitHub 上的 content-produce repo。這份文件持續更新，最後一次補充：2026-12-03。
   </footer>
 </div>
 
