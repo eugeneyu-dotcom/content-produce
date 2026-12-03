@@ -5,7 +5,7 @@ pubDate: 2026-04-24T03:00:27
 description: "Ankerのマグネット式ケーブルホルダーを3年使った体験から、磁力の仕組みや設置方法、結束バンドとの違いを語ります。"
 type: "post"
 heroImage: "/media-images/posts/magnetic-cable-holder-guide-japan-cover.png"
-category: "3. 配線管理の美學 (Cable Management)"
+category: "3. 配線管理の美学 (Cable Management)"
 ---
 
 <div class="mds-container" style="max-width: 1200px; margin: 0 auto; width: 94%; padding: 20px 0; box-sizing: border-box;">

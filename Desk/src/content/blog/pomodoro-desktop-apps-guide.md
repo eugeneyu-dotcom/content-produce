@@ -5,7 +5,7 @@ pubDate: 2026-03-13T07:13:48
 description: "友人に勧められてポモドーロ・テクニックとデスクトップのタイマーアプリを1週間試した体験談。合わなかった理由と、集中できないのではなく「中断されやすい」のだと気づくまで。"
 type: "post"
 heroImage: "/media-images/posts/pomodoro-desktop-apps-guide-cover.png"
-category: "7. 集中とフローの心理學 (Psychology of Flow)"
+category: "7. 集中とフローの心理学 (Psychology of Flow)"
 ---
 
 ## 友人が「ポモドーロ信者」になった

@@ -3,7 +3,7 @@ title: "作業効率を爆上げ！集中できるワークスペースの秘密
 slug: "sagyo-koritsu-bakuage-workspace-himitsu"
 pubDate: 2026-06-24T13:35:16.050Z
 description: "自宅での作業効率に悩んでいませんか？私の実体験に基づき、集中力を劇的に高めるワークスペースの作り方、心理学、具体的な環境整備術をご紹介します。フリーランスが小さなオフィスを借りるまでの道のりから、生産性向上への鍵を探ります。"
-category: "7. 集中とフローの心理學 (Psychology of Flow)"
+category: "7. 集中とフローの心理学 (Psychology of Flow)"
 heroImage: "/media-images/posts/sagyo-koritsu-bakuage-workspace-himitsu.png"
 ---
 

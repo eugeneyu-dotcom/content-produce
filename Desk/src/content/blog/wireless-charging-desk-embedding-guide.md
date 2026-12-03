@@ -5,7 +5,7 @@ pubDate: 2026-04-23T02:46:10
 description: "デスクにワイヤレス充電器を埋め込む電磁誘導の原理と、貼り付け式・穴開け式のDIY手順、よくある誤解を解説します。"
 type: "post"
 heroImage: "/media-images/posts/wireless-charging-desk-embedding-guide-cover.png"
-category: "3. 配線管理의 美學 (Cable Management)"
+category: "3. 配線管理の美学 (Cable Management)"
 ---
 
 <div class="mds-container" style="max-width: 1200px; margin: 0 auto; width: 94%; padding: 20px 0; box-sizing: border-box;">
