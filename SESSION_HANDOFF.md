@@ -9,8 +9,7 @@
 
 ## 1. 現況摘要
 
-- **最近一次推送**：`ee185b7`（策略日誌 12-03 紀錄）、`01e435a`（Desk 4 篇分類名稱錯字）。
-- **還沒 commit**：這次清理刪掉的 3 個 Astro 範本資料夾與 9 支一次性腳本（`git rm` 已 staged，見第 5 節）。
+- **最近的推送**：`1f173f4`（清理檔案＋這份交接文件）、`ee185b7`（策略日誌 12-03 紀錄）、`01e435a`（Desk 4 篇分類名稱錯字）。
 - **11 月中的大跌**：Dream、joaillerie 從 11-13～11-15 起曝光大跌（Dream 週曝光 1,270 → 256），
   比 11-17、11-19 的改寫還早，沒動過的文章也一起掉，判斷是 11-10 核心更新的後段，不是改寫造成。
   Legend、Desk 沒受影響。**核心更新穩定前，Dream 與 joaillerie 的既有文章不要動**，否則分不出效果。
@@ -77,7 +76,7 @@ dream-about-death 意圖、差異化模組成效、Julian 那篇 HC、AdSense �
 
 ## 5. 這次清理刪掉了什麼
 
-- **git 追蹤的（已 `git rm`，尚未 commit）**：`bustling-bar/`、`cyan-chaos/`、`irregular-inclination/`
+- **git 追蹤的（commit `1f173f4`）**：`bustling-bar/`、`cyan-chaos/`、`irregular-inclination/`
   （三個沒用到的 Astro blog 範本，6-16 Initial Launch 後沒改過，連 node_modules 共約 370 MB）；
   根目錄一次性腳本 `test_google_sheet.js`、`test_imagen.js`、`test_models.js`、`run_agent_test.js`、
   `fix_seo.js`、`add_ga_gsc.js`、`fill_ga_gsc.js`、`fix_manual_image_exts.js`、`check_missing_manual_images.js`
