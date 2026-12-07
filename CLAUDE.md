@@ -340,6 +340,9 @@ cd "/Users/eugeneyu/Desktop/eugeneyu-bitbucket"
 
 ## 專案文件
 
+- `SESSION_HANDOFF.md` — **新 session 接手先讀這份**：目前進度、待 Eugene 決定的事、有日期的待辦、
+  分析工具位置與已知限制。做了新決定就同步更新它跟 `SEO_Strategy_Log.html`
+- `SEO_Strategy_Log.html` — SEO 策略與每次改動的完整紀錄（線上版 artifact 見 SESSION_HANDOFF.md）
 - `AGENTS.md` — AI agent 架構說明
 - `Auto_Update_Blog.md` — 自動更新流程文件
 - `Editor_SOP.md` — 編輯 SOP
