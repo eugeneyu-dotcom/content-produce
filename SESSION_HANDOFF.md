@@ -10,10 +10,10 @@
 
 ## 1. 現況摘要
 
-- **最近的推送**：`3966d96`（Desk 第二批 4 篇擴寫）、`f5aeb29`（Desk 4 篇偏薄文章擴寫）、`8a56422`（Legend 13 篇偏薄文章擴寫）、`e168631`（Legend 加 AdSense 程式碼）、`1f173f4`（清理檔案＋這份交接文件）。
+- **最近的推送**：`93bd0a2`（Desk 第三批 4 篇擴寫）、`3966d96`（Desk 第二批 4 篇擴寫）、`f5aeb29`（Desk 4 篇偏薄文章擴寫）、`8a56422`（Legend 13 篇偏薄文章擴寫）、`e168631`（Legend 加 AdSense 程式碼）、`1f173f4`（清理檔案＋這份交接文件）。
 - **AdSense／偏薄文章**（12-09～12-10）：擴寫方式改成「HC 與既有段落一字不改，只新增附來源的快答、時間線、比較表」，
   Eugene 已同意。Legend 13 篇完成、偏薄歸零；Legend 已放 AdSense 程式碼，建議 Legend 單站先重新申請。
-  Desk 字數最少的 4 篇（creator-streamer、web-kaigi、student-budget、semai-heya）也完成（f5aeb29），第二批 notepc-stand、minimal-desk、desk-ergonomics、dual-monitor 完成（3966d96），Desk 還剩 11 篇；Dream 4 篇、joaillerie 9 篇
+  Desk 字數最少的 4 篇（creator-streamer、web-kaigi、student-budget、semai-heya）也完成（f5aeb29），第二批 notepc-stand、minimal-desk、desk-ergonomics、dual-monitor 完成（3966d96），第三批 ultrawide、sansevieria、pomodoro、dendou-shoukou 完成（93bd0a2），Desk 還剩 7 篇；Dream 4 篇、joaillerie 9 篇
   等核心更新穩定。四站近 28 天合計只有 37 次點擊，任何變現現在都接近零收入；之後若做聯盟行銷，Desk（日本商品）最適合。
 - **11 月中的大跌**：Dream、joaillerie 從 11-13～11-15 起曝光大跌（Dream 週曝光 1,270 → 256），
   比 11-17、11-19 的改寫還早，沒動過的文章也一起掉，判斷是 11-10 核心更新的後段，不是改寫造成。
