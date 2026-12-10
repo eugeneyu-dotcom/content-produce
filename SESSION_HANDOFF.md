@@ -1,15 +1,20 @@
-# Session 交接（最後更新 2026-12-07）
+# Session 交接（最後更新 2026-12-10，Legend 偏薄文章擴寫）
 
 這份文件記錄目前進行中的工作與待辦。專案架構與固定流程看 `CLAUDE.md`；每次決策的完整紀錄看
-`SEO_Strategy_Log.html`（線上版：https://claude.ai/artifact/VmHeP9FcXiuWm9CtGH18GB，目前第 35 版，
-本機檔與線上版內容一致）。接手後如果做了新的決定或改動，記進 SEO_Strategy_Log.html，
+`SEO_Strategy_Log.html`（線上版：https://claude.ai/artifact/VmHeP9FcXiuWm9CtGH18GB，目前第 35 版。
+12-07 之後的紀錄（Pending 新字、AdSense、Legend 擴寫）只寫進本機檔，線上版還沒同步——那次的 session 帳號跟 artifact 擁有者
+不同組織，沒有權限更新）。接手後如果做了新的決定或改動，記進 SEO_Strategy_Log.html，
 並把這份文件的「待辦」更新掉，不要讓兩邊說法不同。
 
 ---
 
 ## 1. 現況摘要
 
-- **最近的推送**：`1f173f4`（清理檔案＋這份交接文件）、`ee185b7`（策略日誌 12-03 紀錄）、`01e435a`（Desk 4 篇分類名稱錯字）。
+- **最近的推送**：`8a56422`（Legend 13 篇偏薄文章擴寫）、`e168631`（Legend 加 AdSense 程式碼）、`1f173f4`（清理檔案＋這份交接文件）。
+- **AdSense／偏薄文章**（12-09～12-10）：擴寫方式改成「HC 與既有段落一字不改，只新增附來源的快答、時間線、比較表」，
+  Eugene 已同意。Legend 13 篇完成、偏薄歸零；Legend 已放 AdSense 程式碼，建議 Legend 單站先重新申請。
+  剩 Desk 字數最少的 4 篇（creator-streamer、web-kaigi、student-budget、semai-heya）；Dream 4 篇、joaillerie 9 篇
+  等核心更新穩定。四站近 28 天合計只有 37 次點擊，任何變現現在都接近零收入；之後若做聯盟行銷，Desk（日本商品）最適合。
 - **11 月中的大跌**：Dream、joaillerie 從 11-13～11-15 起曝光大跌（Dream 週曝光 1,270 → 256），
   比 11-17、11-19 的改寫還早，沒動過的文章也一起掉，判斷是 11-10 核心更新的後段，不是改寫造成。
   Legend、Desk 沒受影響。**核心更新穩定前，Dream 與 joaillerie 的既有文章不要動**，否則分不出效果。
@@ -25,14 +30,12 @@
 
 ## 2. 待 Eugene 決定
 
-- **本週新增兩篇**（還沒加進 Sheet）：
-  - Dream「dream work freud」（每月 100～1,000）：manifest/latent 那組查詢證明站內佛洛伊德主題排得起來，
-    站內只有 freudian-symbols 與 history 兩篇各一句帶到 condensation／displacement。新文章連到
-    manifest-vs-latent，不改那篇。備選 continuity hypothesis（第二順位）。
-  - joaillerie「croix huguenote signification」（每月 100～1,000，KD 35）：跟 médaille miraculeuse 同題型。
-    風險是 médaille（11-28 發佈）還沒有曝光，同類題型還沒驗證；保守做法是等 médaille 收錄後再決定。
-  - Eugene 同意後：用 append 加進 Sheet（Status 留空或 Pending，不要直接 Active），寫 HC 骨架到根目錄
-    `HC_skeletons_YYYYMMDD.txt`。Pillar Post Dimesion 照抄同分類已驗證過的列。
+- **等 Eugene 補 HC（12-07 已加進 Sheet，Status = Pending）**：Dream「dream work freud」、
+  joaillerie「croix huguenote signification」，兩個都是 KD 35。HC 骨架在根目錄 `HC_skeletons_20261207.txt`。
+  Eugene 把 HC 貼進 Sheet 後：用 setStatus 改 Active（先確認關鍵字只有一列）→ `--prepare` → 寫文章 → `--finish`。
+  標題策略：Dream 用 question、joaillerie 用 contrast（接在 médaille 的 number 之後）。
+  新文章連到 manifest-vs-latent／wish-fulfillment／medaille-miraculeuse，不改那些舊文。
+  Dream 備選 continuity hypothesis（第二順位）。
 - **Dream 合併篇的立場**：threat-simulation-theory 合併了兩份立場相反的 HC，寫成「我也曾主張的另一種解釋」，
   等 Eugene 確認。
 
@@ -41,6 +44,7 @@
 | 時間 | 事項 |
 |---|---|
 | 約 12-11 | URL Inspection 重查收錄：Legend 卡住的 7 篇（bigfoot、kuchisake、jersey-devil、light-as-a-feather、loch-ness、yeti、midnight-game）、Desk 11-28 送出的 13 篇、11-28 的 2 篇新文章（active-imagination-jung、medaille-miraculeuse-signification）、月光石、掉牙（spiritual-meaning-of-teeth）。網址清單在 `Search_Console_Check/article_tags/urls_20261127.txt`、`urls_desk_idx_20261128.txt`；跑 `venv/bin/python article_tags/inspect_batch.py <urls.txt> <out.json>`。 |
+| 約 12-11 之後 | Legend 擴寫的 13 篇被重爬後（URL Inspection 看 lastCrawl 晚於 12-10），Eugene 在 AdSense 後台只替 Legend 重新申請。 |
 | 約 12-11 | felt-desk-mat-non-slip-guide-japan 如果還沒收錄，提議併入 desk-mat-felt-demerit（301）。 |
 | 核心更新穩定後 | 重看 Dream／joaillerie：manifest-vs-latent（最近第 40 名上下）、oeil-bleu-grec、掉牙、jungian-dream-symbols-guide。11-19 補快答的前後比較目前無法歸因，快答不要拿掉。 |
 | 持續 | jungian-shadow-dreams 與 same-house 維持觀察期：不改標題、不重送 Indexing API。 |
