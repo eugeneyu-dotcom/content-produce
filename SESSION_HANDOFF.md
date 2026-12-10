@@ -1,8 +1,8 @@
-# Session 交接（最後更新 2026-12-10，Legend 偏薄文章擴寫）
+# Session 交接（最後更新 2026-12-10，Legend 與 Desk 偏薄文章擴寫）
 
 這份文件記錄目前進行中的工作與待辦。專案架構與固定流程看 `CLAUDE.md`；每次決策的完整紀錄看
 `SEO_Strategy_Log.html`（線上版：https://claude.ai/artifact/VmHeP9FcXiuWm9CtGH18GB，目前第 35 版。
-12-07 之後的紀錄（Pending 新字、AdSense、Legend 擴寫）只寫進本機檔，線上版還沒同步——那次的 session 帳號跟 artifact 擁有者
+12-07 之後的紀錄（Pending 新字、AdSense、Legend／Desk 擴寫）只寫進本機檔，線上版還沒同步——那次的 session 帳號跟 artifact 擁有者
 不同組織，沒有權限更新）。接手後如果做了新的決定或改動，記進 SEO_Strategy_Log.html，
 並把這份文件的「待辦」更新掉，不要讓兩邊說法不同。
 
@@ -10,10 +10,10 @@
 
 ## 1. 現況摘要
 
-- **最近的推送**：`8a56422`（Legend 13 篇偏薄文章擴寫）、`e168631`（Legend 加 AdSense 程式碼）、`1f173f4`（清理檔案＋這份交接文件）。
+- **最近的推送**：`f5aeb29`（Desk 4 篇偏薄文章擴寫）、`8a56422`（Legend 13 篇偏薄文章擴寫）、`e168631`（Legend 加 AdSense 程式碼）、`1f173f4`（清理檔案＋這份交接文件）。
 - **AdSense／偏薄文章**（12-09～12-10）：擴寫方式改成「HC 與既有段落一字不改，只新增附來源的快答、時間線、比較表」，
   Eugene 已同意。Legend 13 篇完成、偏薄歸零；Legend 已放 AdSense 程式碼，建議 Legend 單站先重新申請。
-  剩 Desk 字數最少的 4 篇（creator-streamer、web-kaigi、student-budget、semai-heya）；Dream 4 篇、joaillerie 9 篇
+  Desk 字數最少的 4 篇（creator-streamer、web-kaigi、student-budget、semai-heya）也完成（f5aeb29），Desk 還剩 15 篇；Dream 4 篇、joaillerie 9 篇
   等核心更新穩定。四站近 28 天合計只有 37 次點擊，任何變現現在都接近零收入；之後若做聯盟行銷，Desk（日本商品）最適合。
 - **11 月中的大跌**：Dream、joaillerie 從 11-13～11-15 起曝光大跌（Dream 週曝光 1,270 → 256），
   比 11-17、11-19 的改寫還早，沒動過的文章也一起掉，判斷是 11-10 核心更新的後段，不是改寫造成。
