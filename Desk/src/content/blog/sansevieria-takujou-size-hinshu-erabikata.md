@@ -11,6 +11,16 @@ heroImage: "/media-images/posts/sansevieria-takujou-size-hinshu-erabikata.webp"
 
 <p>引っ越し祝いに友人からサンスベリアをもらったことがある。よくある一般的な品種で、最初は<a href="/category/biophilic-design/">机の隅に置く観葉植物</a>としてちょうどいいサイズだった。ところが半年後、その鉢はすでに私の身長の半分近くまで育ってしまい、当初想像していた「机の角にちょこんと置く」姿とはまったく違うものになっていた。結局デスクから降ろして床の隅に移動させることになり、机の上にはむしろ中途半端な空白ができてしまった。</p>
 
+## よくある質問：卓上サンスベリア
+
+<p><strong>冬の水やりと最低温度は？</strong> 英国王立園芸協会（RHS）の<a href="https://www.rhs.org.uk/plants/16428/sansevieria-trifasciata-hahnii/details" target="_blank" rel="noopener noreferrer">'Hahnii'の品種ページ</a>では、水のやりすぎを避け、次の水やりまでに用土を乾かすよう勧めている。耐寒性の区分はH1Bで、目安となる最低温度は10〜15°C。屋外に出せるのは夏だけで、それ以外は霜の当たらない室内で育てる前提の植物だ。冬の窓際デスクは夜間に冷え込みやすいので、乾かし気味の管理と置き場所の温度の両方を見ておきたい。</p>
+
+<p><strong>猫や犬がいても置ける？</strong> 米国動物虐待防止協会（ASPCA）は<a href="https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/snake-plant" target="_blank" rel="noopener noreferrer">スネークプラント（Sansevieria trifasciata）を犬と猫に有毒な植物</a>として掲載している。原因物質はサポニンで、食べた場合の症状として吐き気、嘔吐、下痢が挙げられている。RHSも「食べると有害」としている。ペットが机に飛び乗る家では、手の届かない位置に置くか、別の植物を選ぶほうが無難だ。</p>
+
+<p><strong>日陰のデスクでも育つ？</strong> RHSの'Hahnii'のページでは、明るい光を好むが、より弱い光にも耐えると説明されている。種としてのサンスベリアについては、室内なら明るい散光に置き、夏の直射日光は避けるよう書かれている。暗い場所でも枯れにくいことと、よく育つことは別の話だと考えておくといい。</p>
+
+<p><strong>今は「ドラセナ」と表示されているのはなぜ？</strong> 分類の見直しで、サンスベリア属はドラセナ属にまとめられた。RHSの<a href="https://www.rhs.org.uk/plants/16430/i-sansevieria-trifasciata-i/details" target="_blank" rel="noopener noreferrer">Sansevieria trifasciataのページ</a>でも、シノニムとしてDracaena trifasciataが併記されている。店頭や通販で「ドラセナ・トリファスキアータ」と書かれていても、中身は同じ種を指している。</p>
+
 ## 「サンスベリア＝ズボラでも育つ」だけでは選び方として足りない
 
 <p>サンスベリアが選ばれる理由は乾燥に強く手入れが楽で、ズボラな人にも向いているからだ。ただ、購入する前に「サンスベリア」という名前が実は単一の品種を指すわけではないという点に気づいている人は少ない。花屋やホームセンターで最も多く流通しているタイプ（Sansevieria trifasciata）は、そもそも上に向かって直立成長する性質を持っている。机に置いて数ヶ月経てば、デスクライトと同じくらいの高さまで育ってしまうのが普通で、長期的に卓上へ置き続けるにはあまり向いていない。</p>
@@ -23,9 +33,45 @@ heroImage: "/media-images/posts/sansevieria-takujou-size-hinshu-erabikata.webp"
 
 <p>正しい品種さえ選べば、サンスベリアは確かに卓上に置く植物として優秀だと思う。問題は品種そのものではなく、多くの人（私の友人も含めて）が購入時にこの違いに全く気づかず、単に「サンスベリア」というラベルだけを見て、最も流通量が多く安価な直立の大型品種を選んでしまうことにある。結果として、当初期待していたサイズ感とは全く違うものが育ってしまう。通販サイトを見ても<a href="https://store.shopping.yahoo.co.jp/midoris/sansevieria-4.html">4号サイズ</a>程度のコンパクトな鉢がデスク周りに馴染むと紹介されてはいるものの、鉢のサイズ表記だけでは、その中の品種が将来どこまで伸びるかまでは分からない。</p>
 
+## 公的な植物データベースで見る、品種ごとの最終サイズ
+
+<p>品種による違いは、園芸団体の公開データで確かめられる。下の表は、RHSの植物データベースに掲載されている「最終的な高さ」と「そこに達するまでの年数」をまとめたものだ。数値は屋外を含む一般的な栽培条件での目安で、室内の鉢植えでは光や鉢の大きさによって変わる。</p>
+
+<table>
+<thead>
+<tr><th>品種</th><th>最終的な高さ</th><th>最終的な広がり</th><th>成熟までの年数</th><th>最低温度の目安</th></tr>
+</thead>
+<tbody>
+<tr><td>Sansevieria trifasciata（原種）</td><td>1〜1.5m</td><td>0.1〜0.5m</td><td>5〜10年</td><td>5〜10°C（H1C）</td></tr>
+<tr><td>S. trifasciata var. laurentii（黄色い縁取り）</td><td>0.5〜1m（解説文では最大75cm）</td><td>0.1〜0.5m</td><td>5〜10年</td><td>10〜15°C（H1B）</td></tr>
+<tr><td>S. trifasciata 'Hahnii'（ロゼット型）</td><td>0.1〜0.5m</td><td>0.1〜0.5m</td><td>2〜5年</td><td>10〜15°C（H1B）</td></tr>
+</tbody>
+</table>
+
+<p>表を見ると、同じtrifasciataでも直立型の原種は最終的に1mを超える一方、'Hahnii'は葉が放射状に広がるコンパクトな株にとどまる。シンガポール国立公園局の植物データベースでは、黄色斑の'Golden Hahnii'を高さ10〜15cm程度の成長の遅い多肉質の草本として紹介している。買う前にラベルの学名や品種名まで確認するのは、この差があるからだ。</p>
+
+## 置き場所を決める前に確認したい育成条件
+
+<table>
+<thead>
+<tr><th>項目</th><th>公開データの内容</th><th>出典</th></tr>
+</thead>
+<tbody>
+<tr><td>光</td><td>明るい光を好むが弱い光にも耐える。室内では明るい散光、夏の直射日光は避ける</td><td>RHS</td></tr>
+<tr><td>水やり</td><td>水のやりすぎを避け、用土が乾いてから与える。冬の過湿から守る</td><td>RHS</td></tr>
+<tr><td>用土</td><td>水はけのよいローム質または砂質、アルカリ性〜中性</td><td>RHS</td></tr>
+<tr><td>植え替え</td><td>鉢いっぱいに根が回ったときだけ行う</td><td>RHS</td></tr>
+<tr><td>ペット</td><td>犬・猫に有毒（サポニン）</td><td>ASPCA</td></tr>
+</tbody>
+</table>
+
+<p>植え替えを頻繁にしなくていい点は、机の上に長く置く植物として扱いやすい。RHSは原種と'Hahnii'のどちらについても「放っておいても耐える」と書いているが、それは水やりの手間の話であって、最終的な高さは品種ごとにまったく違う。</p>
+
 ## NASAの研究が保証しているのは「空気清浄効果」であって「サイズ」ではない
 
 <p>NASAの空気清浄植物研究では、サンスベリア属は夜間も酸素を放出し続け、ホルムアルデヒドなどの揮発性物質を吸収する数少ない室内植物のひとつとして挙げられている。これがサンスベリアがデスク向け植物としてよく推薦される理由のひとつでもある。ただし、この研究が検証しているのはサンスベリア属全体としての空気清浄能力であって、どの品種のサイズが卓上に向いているかまでは区別していない。だからこそ、清浄効果への期待と実際のサイズ選びは、別々に確認しておく必要がある。</p>
+
+<p>なお、その後の研究では室内での効果について異なる見方も出ている。ドレクセル大学のマイケル・ウェアリングとブライアン・カミングスは2019年、30年分・十数件の研究を見直したレビューを<a href="https://drexel.edu/news/archive/2019/November/potted-plants-do-not-improve-air-quality" target="_blank" rel="noopener noreferrer">Journal of Exposure Science and Environmental Epidemiologyに発表</a>した。それによると、NASAを含む従来の実験は密閉された小さな容器の中で行われたもので、実際の住宅やオフィスでは換気や自然な空気の入れ替えのほうが揮発性有機化合物をはるかに速く薄めるため、鉢植えによる空気質への影響はごくわずかだという。同時に著者らは、植物が空間の見た目をよくすることまでは否定していない。</p>
 
 <figure class="aligncenter size-large" style="margin-top: 60px;">
     <img src="/media-images/posts/sansevieria-takujou-size-hinshu-erabikata-footer.webp" alt="「サンスベリア」で本当に卓上サイズなのは、たった1つの品種だけだった" style="border-radius: 8px; width: 100%; height: auto;" />
