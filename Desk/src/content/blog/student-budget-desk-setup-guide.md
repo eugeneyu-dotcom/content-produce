@@ -1,5 +1,5 @@
 ---
-title: "学生の一人暮らしデスクは、2000円の工夫から始まる"
+title: "学生の一人暮らしデスクは、1万円の工夫から始まる"
 slug: "student-budget-desk-setup-guide"
 pubDate: 2026-08-26T09:15:00.000Z
 description: "学生の一人暮らし・コスパ重視のデスク環境ガイド。狭い部屋と限られた予算を前提に、既存記事から低コストで効果の高いものだけをまとめました。"
@@ -77,5 +77,5 @@ heroImage: "/media-images/posts/student-budget-desk-setup-guide.webp"
 <p>高価な家具や大掛かりな模様替えをしなくても、今のデスクのまま、こうした小さな工夫を積み重ねるだけで一人暮らしの作業環境は十分改善できます。</p>
 
 <figure class="aligncenter size-large" style="margin-top: 60px;">
-    <img src="/media-images/posts/student-budget-desk-setup-guide-footer.webp" alt="学生の一人暮らしデスクは、2000円の工夫から始まる" style="border-radius: 8px; width: 100%; height: auto;" />
+    <img src="/media-images/posts/student-budget-desk-setup-guide-footer.webp" alt="学生の一人暮らしデスクは、1万円の工夫から始まる" style="border-radius: 8px; width: 100%; height: auto;" />
 </figure>
