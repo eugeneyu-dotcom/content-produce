@@ -43,7 +43,7 @@
 
 | 時間 | 事項 |
 |---|---|
-| 約 12-11 | URL Inspection 重查收錄：Legend 卡住的 7 篇（bigfoot、kuchisake、jersey-devil、light-as-a-feather、loch-ness、yeti、midnight-game）、Desk 11-28 送出的 13 篇、11-28 的 2 篇新文章（active-imagination-jung、medaille-miraculeuse-signification）、月光石、掉牙（spiritual-meaning-of-teeth）。網址清單在 `Search_Console_Check/article_tags/urls_20261127.txt`、`urls_desk_idx_20261128.txt`；跑 `venv/bin/python article_tags/inspect_batch.py <urls.txt> <out.json>`。 |
+| ~~約 12-11~~ 12-11 已做（結果見 SEO_Strategy_Log 12-11 段、`article_tags/inspect_20261211.json`；12-10 擴寫的頁面都還沒被重爬，約 12-18 再查一次） | URL Inspection 重查收錄：Legend 卡住的 7 篇（bigfoot、kuchisake、jersey-devil、light-as-a-feather、loch-ness、yeti、midnight-game）、Desk 11-28 送出的 13 篇、11-28 的 2 篇新文章（active-imagination-jung、medaille-miraculeuse-signification）、月光石、掉牙（spiritual-meaning-of-teeth）。網址清單在 `Search_Console_Check/article_tags/urls_20261127.txt`、`urls_desk_idx_20261128.txt`；跑 `venv/bin/python article_tags/inspect_batch.py <urls.txt> <out.json>`。 |
 | 約 12-11 之後 | Legend 擴寫的 13 篇被重爬後（URL Inspection 看 lastCrawl 晚於 12-10），Eugene 在 AdSense 後台只替 Legend 重新申請。 |
 | 約 12-11 | felt-desk-mat-non-slip-guide-japan 如果還沒收錄，提議併入 desk-mat-felt-demerit（301）。 |
 | 核心更新穩定後 | 重看 Dream／joaillerie：manifest-vs-latent（最近第 40 名上下）、oeil-bleu-grec、掉牙、jungian-dream-symbols-guide。11-19 補快答的前後比較目前無法歸因，快答不要拿掉。 |
