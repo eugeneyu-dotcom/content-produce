@@ -22,7 +22,7 @@ heroImage: "/media-images/posts/horror-movies-based-on-real-urban-legends.webp"
 
 ## The Mothman Prophecies (2002)
 
-<p>The film dramatizes journalist John Keel's investigation into sightings of a tall, winged, red-eyed creature reported around Point Pleasant, West Virginia between November 1966 and December 1967 — sightings that locals connected, after the fact, to the collapse of the Silver Bridge. Whatever the creature actually was, the reports themselves are well documented, and the article covering the <a href="/blog/historical-evidence-of-the-mothman/">historical evidence behind the Mothman sightings</a> goes through the primary sources in more detail than the film has time for. It's also worth reading how <a href="/blog/cryptids-vs-urban-legends-differences-mothman/">Mothman differs from a typical urban legend</a> — the sighting reports predate any campfire retelling.</p>
+<p>The film dramatizes journalist John Keel's investigation into sightings of a tall, winged, red-eyed creature reported around Point Pleasant, West Virginia between November 1966 and December 1967 — sightings that locals connected, after the fact, to the collapse of the Silver Bridge. Whatever the creature actually was, the reports themselves are well documented, and the article covering the <a href="/blog/historical-evidence-of-the-mothman/">historical evidence behind the Mothman sightings</a> goes through the primary sources in more detail than the film has time for. It's also worth reading how <a href="/blog/historical-evidence-of-the-mothman/">Mothman differs from a typical urban legend</a> — the sighting reports predate any campfire retelling.</p>
 
 ## Candyman (1992)
 

@@ -6,6 +6,7 @@ description: "How crowdsourced cryptid maps turn scattered sightings into a geog
 type: "post"
 heroImage: "/media-images/posts/local-legends-of-cryptids-map-analysis-cover.png"
 category: "3. Cryptids & Biological Anomalies"
+noindex: true
 ---
 
 <div class="content-container" style="max-width: 1000px; margin: 0 auto; width: 92%; padding: 30px 0; box-sizing: border-box;"Segoe UI', Roboto, Helvetica, Arial, sans-serif;">

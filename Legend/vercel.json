@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/biological-explanation-for-cryptid-sightings/",
-      "destination": "/blog/cryptids-vs-urban-legends-differences-mothman/",
+      "destination": "/blog/historical-evidence-of-the-mothman/",
       "permanent": true
     },
     {
@@ -12,12 +12,12 @@
     },
     {
       "source": "/cryptids-vs-urban-legends-differences-mothman/",
-      "destination": "/blog/cryptids-vs-urban-legends-differences-mothman/",
+      "destination": "/blog/historical-evidence-of-the-mothman/",
       "permanent": true
     },
     {
       "source": "/cultural-impact-of-cryptozoology/",
-      "destination": "/blog/cryptids-vs-urban-legends-differences-mothman/",
+      "destination": "/blog/historical-evidence-of-the-mothman/",
       "permanent": true
     },
     {
@@ -127,12 +127,17 @@
     },
     {
       "source": "/blog/cultural-impact-of-cryptozoology/",
-      "destination": "/blog/cryptids-vs-urban-legends-differences-mothman/",
+      "destination": "/blog/historical-evidence-of-the-mothman/",
       "permanent": true
     },
     {
       "source": "/blog/biological-explanation-for-cryptid-sightings/",
-      "destination": "/blog/cryptids-vs-urban-legends-differences-mothman/",
+      "destination": "/blog/historical-evidence-of-the-mothman/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cryptids-vs-urban-legends-differences-mothman/",
+      "destination": "/blog/historical-evidence-of-the-mothman/",
       "permanent": true
     }
   ]
